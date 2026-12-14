@@ -2,5 +2,5 @@ id=powerkeeper_bind
 name=PowerKeeper Bind Mount (FPS Limit Removed)
 version=v1.0
 versionCode=1
-author=DroidAgent
+author=Qwerty11-ops
 description=Bind-mounts patched PowerKeeper.apk over stock on every boot. PowerKeeper ONLY. No magic mount. Survives soft-reboots. Delete module + reboot to revert. Credit: PowerKeeper / FPS Limitation Patcher by Kashi (Mods Center) - https://gitlab.com/mods-center/FPS-Limitation-Patcher
