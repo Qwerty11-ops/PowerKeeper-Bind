@@ -1,4 +1,5 @@
-# PowerKeeper Bind Mount (`powerkeeper_bind`)
+# PowerKeeper Bind
+(`powerkeeper_bind`)
 
 Created for **temporary root** users who struggle with module mounting. This module **does not need any meta-module** (such as **Magic Mount** or **OverlayFS**) and is made **only for PowerKeeper**—it bind-mounts the patched `PowerKeeper.apk` over the stock APK at runtime without touching `/system` or anything else.
 
